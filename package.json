@@ -1,0 +1,18 @@
+{
+  "name": "zoom-gpt-minutes",
+  "type": "module",
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/vercel": "^8.2.5",
+    "astro": "^5.12.8"
+  },
+  "devDependencies": {
+    "@astrojs/tailwind": "^6.0.2"
+  }
+}
